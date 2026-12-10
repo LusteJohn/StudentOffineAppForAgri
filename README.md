@@ -2,6 +2,19 @@
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
+## Windows desktop build
+
+The Windows installer wraps the web export in Electron; it is separate from the Android and iOS EAS builds.
+
+On Windows, run:
+
+```bash
+npm ci
+npm run desktop:build
+```
+
+The x64 installer is written to `release/`. It is unsigned, so Windows may show a SmartScreen warning until a code-signing certificate is configured. The `Build Windows desktop installer` GitHub Actions workflow also builds it on pushes to `main` or when run manually, then uploads it as an artifact.
+
 ## Get started
 
 1. Install dependencies

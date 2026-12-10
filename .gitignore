@@ -8,6 +8,11 @@ node_modules/
 dist/
 web-build/
 expo-env.d.ts
+/release/
+/release-clean/
+/release-final/
+/release-validation/
+/release-validation2/
 
 # Native
 .kotlin/
