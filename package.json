@@ -48,6 +48,7 @@
     "ios": "expo run:ios",
     "web": "expo start --web",
     "build": "expo export --platform web && node scripts/copy-staff-web.js",
+    "desktop:build": "npm run build && npm ci --prefix desktop && npm run dist:win --prefix desktop -- --projectDir=desktop",
     "lint": "expo lint"
   },
   "private": true
